@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruby Crochet</title>
+</head>
+<body style="background:#ffe6f0; text-align:center; font-family:sans-serif;">
+  <h1 style="color:#d63384;">Ruby Crochet 🌸</h1>
+  <p>Hecho a mano con amor</p>
+</html>.info-tienda {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px;
+  margin: 20px 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.info-tienda h3 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 10px;
+}
+
+.info-tienda ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-tienda li {
+  font-size: 15px;
+  padding: 6px 0;
+  color: #444;
+}
